@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm Yejun Guan  
 
-<!--
-**wonton1979/wonton1979** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Junior Software Developer** | React • Java • Spring Boot • Python  
+☁️ **Cloud Certified:** AWS Certified Cloud Practitioner • Microsoft Azure Fundamentals  
+💡 Passionate about building real-world applications in travel, finance, and automation.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔨 Tech Stack
+- **Frontend:** React, TailwindCSS, Axios  
+- **Backend:** Java (Spring Boot), Node.js, Express  
+- **Cloud & DevOps:** AWS (ECS, Fargate, RDS), Azure, Docker  
+- **Other:** REST APIs, Git, SQL, Playwright  
+
+---
+
+## 🌟 Featured Projects
+- 🗺️ [**Short Breaks Hub**](https://github.com/wonton1979/short-breaks-hub)  
+  Travel itinerary planner with hotel recommendations (affiliate-ready).  
+
+- 📰 [**NC News**](https://github.com/wonton1979/nc-news)  
+  Reddit-style news app (React + Express).  
+
+- 📒 [**Travel Diary**](https://github.com/wonton1979/Travel-Diary)  
+  Full-stack app for sharing and exploring travel memories.  
+
+---
+
+## 📈 What I'm Working On
+- 🚀 Improving **Short Breaks Hub** with hotel & itinerary APIs.  
+- 🧩 Practicing **data structures & algorithms** (NeetCode roadmap).  
+- 🎯 Preparing for **AWS Developer Associate** certification.  
+
+---
+
+## 📫 Connect with Me
+- 📧 Email: **guanyejun79@gmail.com**  
+- 💼 LinkedIn: *http://linkedin.com/in/yejun-guan-6470138b*  
+
+---
+
+✨ *“Code with purpose, learn with passion.”*  
