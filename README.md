@@ -10,19 +10,21 @@
 - **Frontend:** React, TailwindCSS, Axios  
 - **Backend:** Java (Spring Boot), Node.js, Express  
 - **Cloud & DevOps:** AWS (ECS, Fargate, RDS), Azure, Docker  
-- **Other:** REST APIs, Git, SQL, Playwright  
+- **Other:** REST APIs, Git, SQL, Playwright,Python  
 
 ---
 
 ## 🌟 Featured Projects
 - 🗺️ [**Short Breaks Hub**](https://github.com/wonton1979/short-breaks-hub)  
-  Travel itinerary planner with hotel recommendations (affiliate-ready).  
+  Travel itinerary planner with hotel recommendations (affiliate-ready).
 
 - 📰 [**NC News**](https://github.com/wonton1979/nc-news)  
   Reddit-style news app (React + Express).  
 
-- 📒 [**Travel Diary**](https://github.com/wonton1979/Travel-Diary)  
-  Full-stack app for sharing and exploring travel memories.  
+- 📒 [**Recipes Manager**]([https://github.com/wonton1979/Travel-Diary](https://github.com/wonton1979/RecipesManager.git))  
+  Users are able to browse, search food recipes, add them to their favorite list. Users can get a step by step
+guide to cook the dish they like. For the admin functions. Admin can add, delete, or update each single
+recipe. This project was developed by using Python Tkinter and SQLite.
 
 ---
 
