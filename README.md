@@ -21,10 +21,8 @@
 - 📰 [**NC News**](https://github.com/wonton1979/nc-news)  
   Reddit-style news app (React + Express).  
 
-- 📒 [**Recipes Manager**]([https://github.com/wonton1979/Travel-Diary](https://github.com/wonton1979/RecipesManager.git))  
-  Users are able to browse, search food recipes, add them to their favorite list. Users can get a step by step
-guide to cook the dish they like. For the admin functions. Admin can add, delete, or update each single
-recipe. This project was developed by using Python Tkinter and SQLite.
+- 📒 [**Recipes Manager**](https://github.com/wonton1979/RecipesManager.git)
+  Users are able to browse, search food recipes, add them to their favorite list. Users can get a step by step guide to cook the dish they like. This project was developed by using Python Tkinter and SQLite.
 
 ---
 
