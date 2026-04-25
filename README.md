@@ -1,41 +1,92 @@
-# 👋 Hi, I'm Yejun Guan  
+# Hi, I'm Yejun 👋
 
-🚀 **Junior Software Developer** | React • Java • Spring Boot • Python  
-☁️ **Cloud Certified:** AWS Certified Cloud Practitioner • Microsoft Azure Fundamentals  
-💡 Passionate about building real-world applications in travel, finance, and automation.  
-
----
-
-## 🔨 Tech Stack
-- **Frontend:** React, TailwindCSS, Axios  
-- **Backend:** Java (Spring Boot), Node.js, Express  
-- **Cloud & DevOps:** AWS (ECS, Fargate, RDS), Azure, Docker  
-- **Other:** REST APIs, Git, SQL, Playwright,Python  
+💻 Full Stack Developer | Java (Spring Boot) + JavaScript (React, Express) + FastAPI
+☁️ AWS Certified (Cloud Practitioner) | Azure Fundamentals (AZ-900)
+📍 Based in the UK
 
 ---
 
-## 🌟 Featured Projects
-- 🗺️ [**Short Breaks Hub**](https://github.com/wonton1979/short-breaks-hub)  
-  Travel itinerary planner with hotel recommendations (affiliate-ready).
+## 🚀 About Me
 
-- 📰 [**NC News**](https://github.com/wonton1979/nc-news)  
-  Reddit-style news app (React + Express).  
+I'm a full stack developer focused on building **real-world, production-style applications** across both backend and frontend.
 
-- 📒 [**Recipes Manager**](https://github.com/wonton1979/RecipesManager.git)
-  Users are able to browse, search food recipes, add them to their favorite list. Users can get a step by step guide to cook the dish they like. This project was developed by using Python Tkinter and SQLite.
+I enjoy designing systems end-to-end — from API design and database modeling to UI and cloud deployment on AWS.
+
+Currently preparing for the **AWS Developer Associate certification** and strengthening my **data structures & algorithms** skills.
 
 ---
 
-## 📈 What I'm Working On
-- 🚀 Improving **Short Breaks Hub** with hotel & itinerary APIs.  
-- 🧩 Practicing **data structures & algorithms** (NeetCode roadmap).  
-- 🎯 Preparing for **AWS Developer Associate** certification.  
+## 🔥 Featured Projects
+
+### 🌍 ShortbreakHub (Full Stack Travel Platform)
+
+* Java + Spring Boot backend with JWT authentication
+* React + Tailwind frontend
+* PostgreSQL (AWS RDS) + deployed on AWS (ECS, S3)
+* SEO-focused travel itinerary platform with real-world structure
+
+👉 Focus: Full-stack architecture + AWS deployment
 
 ---
 
-## 📫 Connect with Me
-- 📧 Email: **guanyejun79@gmail.com**  
-- 💼 LinkedIn: *http://linkedin.com/in/yejun-guan-6470138b*  
+### 💰 BudgetWise Desktop (In Progress)
+
+* FastAPI backend + SQLAlchemy
+* PySide6 desktop UI
+* Personal finance tracking with filtering and analytics
+
+👉 Focus: Backend design + desktop application
+
+---
+
+### 🌤️ Weather App (React + API Integration)
+
+* Built with React and modern JavaScript
+* Integrated multiple external APIs for weather data, geolocation, and forecasts
+* Handles asynchronous data fetching and state management
+
+👉 Focus: API integration + real-world frontend development
+
+
+---
+
+### 📰 NC News (Reddit-style App)
+
+* React frontend with REST API integration
+* Sorting, filtering, comments, and voting system
+
+👉 Focus: Frontend + API integration
+
+---
+
+## 🛠 Tech Stack
+
+**Frontend:**
+React, Tailwind CSS, JavaScript
+
+**Backend:**
+Java (Spring Boot), FastAPI, Express (Node.js)
+
+**Database:**
+PostgreSQL, SQLAlchemy, Hibernate (JPA)
+
+**Cloud & DevOps:**
+AWS (ECS, ECR, RDS, S3), Docker
+
+---
+
+## 📚 Currently Learning
+
+* AWS Developer Associate
+* Data Structures & Algorithms
+* System Design
+
+---
+
+## 📫 Contact Me
+
+* LinkedIn: https://www.linkedin.com/in/yejun-guan-6470138b
+* GitHub: https://github.com/wonton1979
 
 ---
 
