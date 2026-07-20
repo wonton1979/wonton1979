@@ -29,13 +29,28 @@ Currently preparing for the **AWS Developer Associate certification** and streng
 
 ---
 
-### 💰 BudgetWise Desktop (In Progress)
+### 💰 BudgetWise Desktop
 
-* FastAPI backend + SQLAlchemy
-* PySide6 desktop UI
-* Personal finance tracking with filtering and analytics
+A full-stack desktop personal finance application built with **FastAPI**, **SQLAlchemy**, and **PySide6**.
 
-👉 Focus: Backend design + desktop application
+**Key Features**
+
+- Expense and savings management
+- Health tracking
+- Appointment management
+- Memorable days
+- Interactive dashboard with analytics and charts
+- Pagination, filtering and CRUD operations
+- RESTful API backend
+
+**Tech Stack**
+
+- FastAPI
+- SQLAlchemy
+- SQLite
+- PySide6
+
+👉 Focus: Desktop application architecture, REST API design, and full-stack Python development.
 
 ---
 
